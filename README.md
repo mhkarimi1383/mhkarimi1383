@@ -105,11 +105,11 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### 👯 Check out some of my recent followers
 
+- [marlonferreira1800-hue](https://github.com/marlonferreira1800-hue)
 - [buraksocial](https://github.com/buraksocial)
 - [kpopdev](https://github.com/kpopdev)
 - [adornetejr](https://github.com/adornetejr)
 - [Vadim-Matsul](https://github.com/Vadim-Matsul)
-- [mohamed-sayed-elmahdy](https://github.com/mohamed-sayed-elmahdy)
 
 
 #### 🏆 GitHub Trophies
