@@ -44,10 +44,10 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### 👷 Check out what I'm currently working on
 
-- [mhkarimi1383/hypr](https://github.com/mhkarimi1383/hypr) - Hyprwm (Hyprland, Hyprlock and Hypridle) configurations (3 days ago)
-- [mhkarimi1383/kitty](https://github.com/mhkarimi1383/kitty) - Kitty Terminal Configuration (Based on catppuccin mocha theme) (5 days ago)
-- [mhkarimi1383/nvim](https://github.com/mhkarimi1383/nvim) -  (5 days ago)
-- [mhkarimi1383/nixos](https://github.com/mhkarimi1383/nixos) - NixOS Configurations using flake and home manager (and other dotfiles as submodules) (5 days ago)
+- [mhkarimi1383/hypr](https://github.com/mhkarimi1383/hypr) - Hyprwm (Hyprland, Hyprlock and Hypridle) configurations (4 days ago)
+- [mhkarimi1383/kitty](https://github.com/mhkarimi1383/kitty) - Kitty Terminal Configuration (Based on catppuccin mocha theme) (6 days ago)
+- [mhkarimi1383/nvim](https://github.com/mhkarimi1383/nvim) -  (6 days ago)
+- [mhkarimi1383/nixos](https://github.com/mhkarimi1383/nixos) - NixOS Configurations using flake and home manager (and other dotfiles as submodules) (6 days ago)
 - [mhkarimi1383/llm-assisted-predictive-autoscaling](https://github.com/mhkarimi1383/llm-assisted-predictive-autoscaling) - An intelligent autoscaling system that uses Large Language Models (LLMs) as a reasoning layer for Kubernetes workload prediction and cluster status to improve scaling decisions. (1 week ago)
 - [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) - Dynamically deploy Stateful Persistent Node-Local Volumes &amp; Filesystems for Kubernetes that is provisioned from RAW-device file loop mounted Local-Hostpath storage. (1 month ago)
 - [Linuxmaster14/iran-docker](https://github.com/Linuxmaster14/iran-docker) - A simple and powerful Bash script to simplify Docker usage on Iranian servers. (1 month ago)
@@ -70,11 +70,11 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### 🔭 Latest releases I've contributed to
 
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) ([n8n@3.7.0](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.0), today) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400&#43; integrations.
-- [rustfs/rustfs](https://github.com/rustfs/rustfs) ([1.1.0-preview.1](https://github.com/rustfs/rustfs/releases/tag/1.1.0-preview.1), 2 days ago) - RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.
-- [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) ([v1.11.0](https://github.com/argoproj/argo-rollouts/releases/tag/v1.11.0), 6 days ago) - Progressive Delivery for Kubernetes
+- [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) ([v0.16.0](https://github.com/openebs/rawfile-localpv/releases/tag/v0.16.0), 1 day ago) - Dynamically deploy Stateful Persistent Node-Local Volumes &amp; Filesystems for Kubernetes that is provisioned from RAW-device file loop mounted Local-Hostpath storage.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) ([n8n@3.7.0](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.0), 1 day ago) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400&#43; integrations.
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) ([1.1.0-preview.1](https://github.com/rustfs/rustfs/releases/tag/1.1.0-preview.1), 3 days ago) - RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.
+- [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) ([v1.11.0](https://github.com/argoproj/argo-rollouts/releases/tag/v1.11.0), 1 week ago) - Progressive Delivery for Kubernetes
 - [ParminCloud/arvancloud-certmanager-issuer](https://github.com/ParminCloud/arvancloud-certmanager-issuer) ([chart-1.0.1](https://github.com/ParminCloud/arvancloud-certmanager-issuer/releases/tag/chart-1.0.1), 2 months ago) - A cert-manager ACME DNS01 solver webhook for ArvanCloud
-- [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) ([v0.15.3](https://github.com/openebs/rawfile-localpv/releases/tag/v0.15.3), 3 months ago) - Dynamically deploy Stateful Persistent Node-Local Volumes &amp; Filesystems for Kubernetes that is provisioned from RAW-device file loop mounted Local-Hostpath storage.
 - [influxdata/docs-v2](https://github.com/influxdata/docs-v2) ([rust-markdown-converter-v0.1.0](https://github.com/influxdata/docs-v2/releases/tag/rust-markdown-converter-v0.1.0), 4 months ago) - InfluxData Documentation that covers InfluxDB Cloud, InfluxDB OSS 2.x, InfluxDB OSS 1.x, InfluxDB Enterprise, Telegraf, Chronograf, Kapacitor, and Flux.
 
 ### 🔨 My recent Pull Requests
