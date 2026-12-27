@@ -91,6 +91,8 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### ⭐ Recent Stars
 
+- [subzeroid/instagrapi](https://github.com/subzeroid/instagrapi) - 🔥 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS (today)
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (today)
 - [Automattic/gravatar](https://github.com/Automattic/gravatar) - Gravatar monorepo. (1 day ago)
 - [omniauth/omniauth](https://github.com/omniauth/omniauth) - OmniAuth is a flexible authentication system utilizing Rack middleware. (1 day ago)
 - [arditore/Seca](https://github.com/arditore/Seca) - Contacts, phone and messages for Android. One Material 3 Expressive design, zero Google dependencies, and end-to-end encrypted messaging between Seca phones. (1 week ago)
@@ -99,8 +101,6 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 - [hanwen/go-fuse](https://github.com/hanwen/go-fuse) - FUSE bindings for Go (1 month ago)
 - [tuna/tunasync-scripts](https://github.com/tuna/tunasync-scripts) - Custom scripts for mirror jobs (1 month ago)
 - [irontec/sngrep](https://github.com/irontec/sngrep) - Ncurses SIP Messages flow viewer (1 month ago)
-- [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes) - git push no-mistakes (1 month ago)
-- [truckersmp-cli/truckersmp-cli](https://github.com/truckersmp-cli/truckersmp-cli) - A simple launcher for truckersMP to be used with wine (2 months ago)
 
 ### 👯 Check out some of my recent followers
 
