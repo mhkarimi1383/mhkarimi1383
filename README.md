@@ -44,8 +44,8 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### 👷 Check out what I'm currently working on
 
-- [mhkarimi1383/llm-assisted-predictive-autoscaling](https://github.com/mhkarimi1383/llm-assisted-predictive-autoscaling) - An intelligent autoscaling system that uses Large Language Models (LLMs) as a reasoning layer for Kubernetes workload prediction and cluster status to improve scaling decisions. (4 days ago)
-- [mhkarimi1383/hypr](https://github.com/mhkarimi1383/hypr) - Hyprwm (Hyprland, Hyprlock and Hypridle) configurations (1 week ago)
+- [mhkarimi1383/llm-assisted-predictive-autoscaling](https://github.com/mhkarimi1383/llm-assisted-predictive-autoscaling) - An intelligent autoscaling system that uses Large Language Models (LLMs) as a reasoning layer for Kubernetes workload prediction and cluster status to improve scaling decisions. (5 days ago)
+- [mhkarimi1383/hypr](https://github.com/mhkarimi1383/hypr) - Hyprwm (Hyprland, Hyprlock and Hypridle) configurations (2 weeks ago)
 - [mhkarimi1383/windeploy-linux](https://github.com/mhkarimi1383/windeploy-linux) - Deploy windows to any device within linux Forked from https://codeberg.org/regnarg/deploy-win10-from-linux to make it cleaner and easier to work with (2 weeks ago)
 - [mhkarimi1383/nixos](https://github.com/mhkarimi1383/nixos) - NixOS Configurations using flake and home manager (and other dotfiles as submodules) (3 weeks ago)
 - [mhkarimi1383/kitty](https://github.com/mhkarimi1383/kitty) - Kitty Terminal Configuration (Based on catppuccin mocha theme) (3 weeks ago)
@@ -70,7 +70,7 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 
 ### 🔭 Latest releases I've contributed to
 
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) ([v2](https://github.com/n8n-io/n8n/releases/tag/v2), today) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400&#43; integrations.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) ([v2](https://github.com/n8n-io/n8n/releases/tag/v2), 1 day ago) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400&#43; integrations.
 - [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) ([v0.16.0](https://github.com/openebs/rawfile-localpv/releases/tag/v0.16.0), 2 weeks ago) - Dynamically deploy Stateful Persistent Node-Local Volumes &amp; Filesystems for Kubernetes that is provisioned from RAW-device file loop mounted Local-Hostpath storage.
 - [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) ([v1.11.0](https://github.com/argoproj/argo-rollouts/releases/tag/v1.11.0), 3 weeks ago) - Progressive Delivery for Kubernetes
 - [ParminCloud/arvancloud-certmanager-issuer](https://github.com/ParminCloud/arvancloud-certmanager-issuer) ([chart-1.0.1](https://github.com/ParminCloud/arvancloud-certmanager-issuer/releases/tag/chart-1.0.1), 2 months ago) - A cert-manager ACME DNS01 solver webhook for ArvanCloud
@@ -85,16 +85,16 @@ Also check out my dotfiles/setups [here](https://github.com/search?q=user%3Amhka
 - [:zap: Add upgrade path inforcement infra in Helm Chart](https://github.com/openebs/rawfile-localpv/pull/426) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (3 months ago)
 - [:loud_sound: Improve CoW test logs](https://github.com/openebs/rawfile-localpv/pull/425) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (3 months ago)
 - [:truck: Add img_file migration](https://github.com/openebs/rawfile-localpv/pull/422) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (3 months ago)
-- [:zap: Improve parameters parsing](https://github.com/openebs/rawfile-localpv/pull/413) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (3 months ago)
+- [:zap: Improve parameters parsing](https://github.com/openebs/rawfile-localpv/pull/413) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (4 months ago)
 - [:bug: Fix apiServer cap kill switch](https://github.com/openebs/rawfile-localpv/pull/409) on [openebs/rawfile-localpv](https://github.com/openebs/rawfile-localpv) (4 months ago)
 - [:arrow_up: Upgrade go mods](https://github.com/mhkarimi1383/url-shortener/pull/42) on [mhkarimi1383/url-shortener](https://github.com/mhkarimi1383/url-shortener) (4 months ago)
 
 ### ⭐ Recent Stars
 
-- [subzeroid/instagrapi](https://github.com/subzeroid/instagrapi) - 🔥 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS (5 days ago)
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (5 days ago)
-- [Automattic/gravatar](https://github.com/Automattic/gravatar) - Gravatar monorepo. (6 days ago)
-- [omniauth/omniauth](https://github.com/omniauth/omniauth) - OmniAuth is a flexible authentication system utilizing Rack middleware. (6 days ago)
+- [subzeroid/instagrapi](https://github.com/subzeroid/instagrapi) - 🔥 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS (6 days ago)
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (6 days ago)
+- [Automattic/gravatar](https://github.com/Automattic/gravatar) - Gravatar monorepo. (1 week ago)
+- [omniauth/omniauth](https://github.com/omniauth/omniauth) - OmniAuth is a flexible authentication system utilizing Rack middleware. (1 week ago)
 - [arditore/Seca](https://github.com/arditore/Seca) - Contacts, phone and messages for Android. One Material 3 Expressive design, zero Google dependencies, and end-to-end encrypted messaging between Seca phones. (2 weeks ago)
 - [MM2-0/Kvaesitso](https://github.com/MM2-0/Kvaesitso) - A search-focused Android launcher (2 weeks ago)
 - [jonrad/lsp-mcp](https://github.com/jonrad/lsp-mcp) - An Model Context Protocol (MCP) server that provides LLMs/AI Agents with the capabilities of a language server protocol (LSP) server. This gives the AI the ability to get language aware context from the codebase. (1 month ago)
